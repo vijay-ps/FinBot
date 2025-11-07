@@ -1,0 +1,65 @@
+# -----------------------
+# Python / Virtual Env
+# -----------------------
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# -----------------------
+# Environment Variables
+# -----------------------
+.env
+.env.local
+.env.*
+!env.example
+
+# -----------------------
+# Databases / JSON / Cache
+# -----------------------
+*.sqlite3
+*.db
+*.db-journal
+*.json
+!financialbot.json   # keep if it's part of config
+
+# -----------------------
+# IDE / Editor Files
+# -----------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# -----------------------
+# Project Specific
+# -----------------------
+# Test or dummy data
+dummy.txt
+
+
+# -----------------------
+# Dependency / Build Files
+# -----------------------
+dist/
+build/
+*.egg-info/
+*.manifest
+*.spec
+
+# -----------------------
+# OS / Misc
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# Lock / Package Management
+# -----------------------
+uv.lock
+Pipfile.lock
+poetry.lock
